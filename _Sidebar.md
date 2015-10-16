@@ -1,6 +1,6 @@
   * Installing the Toolkit
     * Preparing the Server
-      * [Server Overview](ServerOverview.md)
+      * [Server Overview](ServerOverview)
       * [On Windows](ServerWindows.md)
       * [On Linux](ServerLinux.md)
     * [Installing the OAI Toolkit](ToolkitInstall.md)
