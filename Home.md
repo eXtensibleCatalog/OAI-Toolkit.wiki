@@ -3,7 +3,7 @@ The <a href='https://www.extensiblecatalog.org'>eXtensible Catalog (XC)</a> proj
 Please visit our project website at https://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
 
 ### Latest News ###
-* **Issue Tracking and public access** now in GitHub (Oct. 2015)
+* **Issue Tracking** now in GitHub (Oct. 2015)
 
 * **Update:** September 2011: 1.0.8 released.  
 
